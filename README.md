@@ -52,4 +52,3 @@ I choose tools around the problem and evaluation constraints rather than treatin
 ## Contact
 
 - GitHub: [@tuhinapriya](https://github.com/tuhinapriya)
-- Email and LinkedIn can be added here after verifying the public contact details.
