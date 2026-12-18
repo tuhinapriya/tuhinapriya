@@ -1,6 +1,6 @@
 # Tuhina Priya
 
-I build applied AI and data systems with a focus on evaluation, reproducibility, and usable software.
+I build applied AI and data systems focused on evaluation, reproducibility, and usable software.
 
 ## Selected work
 
